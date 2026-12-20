@@ -1,6 +1,6 @@
 # Product taste
 
-Read this guide before you design or change a feature, a page, or a control, and whenever you choose between two ways to build something. It teaches how to think about what to make, what to leave out, how to judge quality, and how to work while you change the product.
+A guide to thinking about a product while you build it. It covers what to make, what to leave out, how to judge quality, and how to work while you change the product.
 
 **Linear is the example, not the product.** The examples in this guide come from Linear, a company that makes an issue tracker. Its designers and engineers, Andreas Eldh, Yann-Edern Gillet and Adrien Griveau, described their work in [Behind The Scenes Of Linear's INSANE Design](https://www.youtube.com/watch?v=icRjQePEa_A) (_Behind the Product_, Nov 2026). The product you are building is the one in this project. Read each Linear example for the reasoning behind it, then decide what that reasoning means here. Linear's specific choices, such as a hidden due date or a game in an empty inbox, show the reasoning at work, and this product makes its own.
 
