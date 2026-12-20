@@ -14,3 +14,8 @@ install more guides.
 - GitHub repository setup standard (repository settings, the
   `main-protection` branch ruleset, and shared labels, with the exact
   `gh api` commands): https://github.com/Zheckan/zrub/blob/main/resources/github-repo-setup-profile/github-repo-setup-profile.md
+- Before deciding what a user-facing feature should do or how a control
+  should behave, read `docs/product-principles.md` if the project has one,
+  then the product taste guide: `docs/project-guides/product-taste.md`, or
+  `npx @zheckan/zrub@latest read product-taste` when it is not installed.
+  For a product taste pass, follow the guide's pass section.

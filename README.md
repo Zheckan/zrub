@@ -4,7 +4,7 @@
 code. Install resources into a project, or read their instructions for a
 one-time task without installing the documents.
 
-Install from five bundled resources, inspect tracked files, and review updates
+Install from six bundled resources, inspect tracked files, and review updates
 and removals. Global skills and automatic repository setup remain future work.
 
 Run one of these commands from the target project's root:
@@ -78,6 +78,13 @@ and bunx.
   branch ruleset, and shared labels to a repository. It changes remote
   configuration when an agent follows it. The
   guide can also be installed at `docs/project-guides/github-repo-setup-profile.md`.
+- **Product taste.** `read product-taste` returns a guide to deciding what
+  to build and judging whether it is good: holding an opinion about how people
+  should work, small details, speed, purposeful motion, and shared systems. It
+  says what goes in a project's own `docs/product-principles.md`, which takes
+  precedence over the guide, and how to run a product taste pass on a change
+  or a page. Both agent templates point to it before product decisions.
+  Installation places it at `docs/project-guides/product-taste.md`.
 - **TypeScript CI setup.** `read typescript-ci-setup`
   includes complete GitHub Actions examples for separate checks and a shared
   job. Before selecting or changing the layout, the guide requires the agent
