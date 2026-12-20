@@ -2,11 +2,11 @@
 
 How to think about a product while you build it: what to make, what to leave out, how to judge whether it is good, and how a team keeps it good. Read it before you design or change a feature, a page, or a control, and whenever you choose between two ways to build something.
 
-It is written for products people use through an interface, such as web, mobile, and desktop apps. In a CLI or a library, apply the parts on opinions, defaults, speed, and output to its commands and API. The parts on menus and motion rarely apply there.
+**Linear is the example, not the product.** The examples in this guide come from Linear, a company that makes an issue tracker. Its designers and engineers, Andreas Eldh, Yann-Edern Gillet and Adrien Griveau, described their work in [Behind The Scenes Of Linear's INSANE Design](https://www.youtube.com/watch?v=icRjQePEa_A) (_Behind the Product_, Nov 2026). The product you are building is the one in this project. Read each Linear example for the reasoning behind it, then decide what that reasoning means here. Linear's specific choices, such as a hidden due date or a game in an empty inbox, show the reasoning at work, and this product makes its own.
+
+This guide is written for products people use through an interface, such as web, mobile, and desktop apps. In a CLI or a library, apply the parts on opinions, defaults, speed, and output to its commands and API. The parts on menus and motion rarely apply there.
 
 The project's product doc, `docs/product-principles.md`, records the opinions this product holds and where it departs from this guide. That doc wins when the two disagree. [The project's product doc](#the-projects-product-doc) says what goes in it.
-
-These ideas come from an interview with Linear's designers and engineers, Andreas Eldh, Yann-Edern Gillet and Adrien Griveau ([Behind The Scenes Of Linear's INSANE Design](https://www.youtube.com/watch?v=icRjQePEa_A), _Behind the Product_, Nov 2026). Linear makes an issue tracker, about as dull a category as software has, and people love it anyway. The examples below are theirs. Take the reasoning, and let your own product supply the answers.
 
 ## Deciding what to build
 
@@ -14,7 +14,7 @@ These ideas come from an interview with Linear's designers and engineers, Andrea
 
 Every tool teaches its users a way to work, whether or not its makers chose one. Choose it on purpose. Linear describes its product as a tool that quietly says how work should be done, not one that only records it.
 
-Listen to users closely and often, and still treat what they ask for as evidence, not as the spec. People asked Linear for due dates on everything and for several assignees per issue. Linear thought both make work worse, so a due date stays hidden until someone sets it, and every issue, project and initiative has exactly one person responsible.
+Listen to users closely and often, and still treat what they ask for as evidence, not as the spec. People asked Linear for due dates on everything and for several assignees per issue. Linear thought both make work worse, so in Linear a due date stays hidden until someone sets it, and every issue, project and initiative has exactly one person responsible.
 
 When a request arrives, ask what it says about how people work, decide how they should work, and build for that. Write the opinion and its reason down where the next person will find it.
 
@@ -34,13 +34,13 @@ Work with several owners has none. Unless there is a stated reason, give each th
 
 ### Build for the person doing the work
 
-Older trackers served the manager, and everyone else reported into them. Linear reversed that, and for years its tagline was "the issue tracker you'll enjoy using". Design each screen for the person whose work it is. A feature that exists so someone can watch others needs a strong reason, and it must not make the watched person's day worse.
+Older issue trackers served the manager, and everyone else reported into them. Linear reversed that, and for years its tagline was "the issue tracker you'll enjoy using". Design each screen for the person whose work it is. A feature that exists so someone can watch others needs a strong reason, and it must not make the watched person's day worse.
 
 Make small contributions cheap and visible. A small fix matters as much as a large feature, so a product that makes small things easy to record and finish gets more of them done.
 
 ### Know what kind of product it is
 
-A two-minute AI prototype of the same category has every feature and none of the opinions. What makes a product real is knowing what it is for, and that decides its tone. A habit tracker wants sounds, streaks and rewards, because the satisfaction is the point. A work tool wants calm, because the work is the point.
+A two-minute AI prototype of a product in your category has every feature and none of the opinions. What makes a product real is knowing what it is for, and that decides its tone. A habit tracker wants sounds, streaks and rewards, because the satisfaction is the point. A work tool wants calm, because the work is the point.
 
 Fun still has a place, where it costs no work. Linear hides a game in an emptied inbox, and made it hard on purpose so people lose fast and go back to work.
 
