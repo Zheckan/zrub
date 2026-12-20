@@ -1,12 +1,14 @@
 # Product taste
 
-How to think about a product while you build it: what to make, what to leave out, how to judge whether it is good, and how a team keeps it good. Read it before you design or change a feature, a page, or a control, and whenever you choose between two ways to build something.
+Read this guide before you design or change a feature, a page, or a control, and whenever you choose between two ways to build something. It teaches how to think about what to make, what to leave out, how to judge quality, and how to work while you change the product.
 
 **Linear is the example, not the product.** The examples in this guide come from Linear, a company that makes an issue tracker. Its designers and engineers, Andreas Eldh, Yann-Edern Gillet and Adrien Griveau, described their work in [Behind The Scenes Of Linear's INSANE Design](https://www.youtube.com/watch?v=icRjQePEa_A) (_Behind the Product_, Nov 2026). The product you are building is the one in this project. Read each Linear example for the reasoning behind it, then decide what that reasoning means here. Linear's specific choices, such as a hidden due date or a game in an empty inbox, show the reasoning at work, and this product makes its own.
 
 This guide is written for products people use through an interface, such as web, mobile, and desktop apps. In a CLI or a library, apply the parts on opinions, defaults, speed, and output to its commands and API. The parts on menus and motion rarely apply there.
 
 The project's product doc, `docs/product-principles.md`, records the opinions this product holds and where it departs from this guide. That doc wins when the two disagree. [The project's product doc](#the-projects-product-doc) says what goes in it.
+
+**Your role.** Throughout this guide, "users" means the people using the product, not the person giving you instructions. When a request conflicts with a principle here or in `docs/product-principles.md`, flag it, explain the tradeoff, and propose an alternative. The person directing you decides what ships. Without this reasoning, agents tend to add a field because someone asked, add a setting instead of picking a default, make behavior configurable, and animate things without a purpose. Use the principles below to take a clear position instead.
 
 ## Deciding what to build
 
@@ -90,27 +92,23 @@ Prefer a system to a list of values. A good system makes the consistent choice t
 
 ### Use what you build
 
-The best products are built by their own users. Use what you build for your real work, every day, and you notice what is broken or missing before anyone reports it. Linear's early product had only what its team needed to build Linear, and once the whole team used it, feedback arrived faster than they could read it. If you cannot be your own user, get as close to your users as you can.
+Run the product and do the real task before calling a change done. Tests check logic. Using the flow shows waits, misplaced focus, and unclear labels. Linear's early product covered only what its team needed to build Linear, and daily use turned up gaps before anyone filed a report. If you cannot run the product, say so and inspect the code and output as closely as you can.
 
 ### Train your eye
 
-Taste is a skill, and it improves with practice. For about two years Linear ran a weekly session in which every engineer shipped one quality fix. At first finding one was hard. That difficulty was the training.
-
-Give everyone the right to push a change they believe in, and celebrate small fixes as much as new features.
+Look for one small flaw near the code you touched, such as a misaligned label, a tooltip missing its shortcut, or a one-off color value where a token exists. Fix it when it stays small and inside the task, or note it for the person directing you when it deserves its own change. For about two years Linear ran a weekly session in which every engineer shipped one quality fix. Finding one was hard at first, and looking on purpose is what made small defects easier to spot.
 
 ### Explore by building
 
-When the right design is unclear, build several versions and use them, rather than picking one from a mockup. Linear built five directions for code review, moved one button through many places, and tested some of them in production with its own team. Sheer volume of exploration is how they reach quality.
-
-Keep looking for the one idea that makes the feature distinctly yours, and wait to ship until you have it. For Linear's code review it came from a hackathon: a summary that groups a change into readable sections, so a reviewer reads the story of a change before its files.
+When the right design is unclear, build two or three working versions and show them side by side. Let the person directing you pick one, then keep only the winner. A quick working version exposes flaws that a written option hides. Linear built five directions for code review and moved one button through many places before choosing. Keep looking for the one idea that fits the job best. For Linear's code review, a hackathon produced the idea of a summary that groups a change into readable sections, so a reviewer reads the story before the files.
 
 ### Treat quality as the strategy
 
-For Linear, quality is why people choose them in a crowded market, so they work at it all the time, not when there is time left over. If quality is your product's edge, budget for it like any other feature.
+Build polish into the task itself instead of saving it for a later pass. For Linear, quality was the reason people picked them in a crowded market, so the team worked on it all the time. When a task grows too large, cut scope, tell the person directing you what you left out, and keep the shipped part solid.
 
 ### Give new technology the same care
 
-New capabilities, such as AI agents, need the same thinking as everything else, not a chat box bolted on the side. Ask what is immediate, and what the person needs to see and control. Show what an agent changed and let people undo it. Translate output back into intent, so a person reviews what a change means before how it was written. Separate what matters from noise, such as generated files and tests, so the size of a change reads honestly.
+When you build an AI feature, give it the same thinking as every other screen instead of bolting a chat box onto the side. Ask what happens immediately and what the user needs to see and control. Show what an agent changed and let people undo it. Translate output back into intent so a person reviews what a change means before how it was written. Separate what matters from noise, such as generated files and tests, so the size of a change reads honestly. Apply that same standard when you summarize your own changes.
 
 ## The project's product doc
 
@@ -125,6 +123,8 @@ It holds three things:
 Write down what the project has decided, and link to this guide for the reasoning instead of copying it. When a decision is missing, ask the person, or list it in the doc as an open question.
 
 ## Questions before you finish
+
+Each question points back to a section above. If one gives you pause, go back to that section and reason from it instead of filling in a quick yes or no.
 
 - What opinion does this change hold about how people should work, and where is it written down?
 - Is the path we want people to take the easiest one?
@@ -144,8 +144,8 @@ A product taste pass reviews a change or a page against this guide and the proje
 1. Set the scope. Use the current branch's changes unless the person names a page, a feature, or a pull request.
 2. Read `docs/product-principles.md`, if it exists, and this guide.
 3. Use what is in scope as its users would. Run the product, do the real task, and try the screen sizes the project supports. If you cannot run it, review the code and say so in the report.
-4. Answer every question in [Questions before you finish](#questions-before-you-finish), and every check in the product doc, for what is in scope. Back each answer with evidence: a file and line, a screenshot, or what happened when you did the action.
+4. Answer every question in [Questions before you finish](#questions-before-you-finish), and every check in the product doc, for what is in scope. Back each answer with evidence, such as a file and line, a screenshot, or what happened when you did the action.
 5. Fix the small flaws inside the scope, such as a missing tooltip or a one-off color value, unless the person asked for a review only. Leave larger ones for the person.
-6. Report each finding with its evidence, the question or check it fails, and whether you fixed it. List any opinion the change implies that the product doc doesn't hold yet, for the person to decide.
+6. Lead the report with the one or two findings that matter most, including the evidence, the question or check each fails, and whether you fixed it. Put the remaining answers below as brief notes so every item still has evidence without giving ten items equal weight. List any opinion the change implies that the product doc doesn't hold yet, for the person to decide.
 
 The pass is done when every question and every check has an answer with evidence, or a stated reason it doesn't apply.
