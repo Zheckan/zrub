@@ -19,8 +19,8 @@ editable managed blocks remain future work.
 
 Installing a conventions guide currently copies its file but does not link
 it from the target project's `AGENTS.md`. The full and minimal agent templates
-link to CI and GitHub setup, but do not yet point to the frontend structure or
-general project guidelines.
+link to CI setup, GitHub setup, and the product taste guide, but do not yet
+point to the frontend structure or general project guidelines.
 
 - Connect selected conventions guides to the project's agent instructions
   with a short description of when each guide applies.

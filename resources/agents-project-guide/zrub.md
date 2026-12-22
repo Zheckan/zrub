@@ -43,6 +43,11 @@ self-service manual for maintaining the guides installed in this project.
   or update the project's workflow file. Receive it with
   `npx @zheckan/zrub@latest read typescript-ci-setup`. Source:
   https://github.com/Zheckan/zrub/blob/main/resources/typescript-ci-setup/typescript-ci-setup.md
+- Decide product behavior or run a product taste pass: read the project's
+  `docs/product-principles.md`, if it exists, then the product taste guide at
+  `docs/project-guides/product-taste.md`, or receive it with
+  `npx @zheckan/zrub@latest read product-taste`. Source:
+  https://github.com/Zheckan/zrub/blob/main/resources/product-taste/product-taste.md
 - Record findings in `docs/findings.md`.
 
 ## Rules

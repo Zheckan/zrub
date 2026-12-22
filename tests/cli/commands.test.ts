@@ -649,6 +649,13 @@ describe('public CLI commands', () => {
           files: ['github-repo-setup-profile.md'],
         },
         {
+          id: 'product-taste',
+          name: 'Product taste',
+          description: expect.any(String),
+          kind: 'guide',
+          files: ['product-taste.md'],
+        },
+        {
           id: 'typescript-ci-setup',
           name: 'TypeScript CI setup',
           description: expect.any(String),

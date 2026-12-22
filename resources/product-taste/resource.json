@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "product-taste",
+  "name": "Product taste",
+  "description": "How to decide what to build, judge quality, and keep a product good: holding an opinion about how work should be done, sweating small details, speed, purposeful motion, shared systems, dogfooding, and exploring by building. Also covers what goes in a project's docs/product-principles.md and how to run a product taste pass.",
+  "kind": "guide",
+  "files": [
+    {
+      "source": "product-taste.md",
+      "destination": "docs/project-guides/product-taste.md"
+    }
+  ]
+}

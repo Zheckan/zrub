@@ -77,6 +77,17 @@ describe('bundled catalog', () => {
         ],
       },
       {
+        id: 'product-taste',
+        kind: 'guide',
+        files: [
+          {
+            source: 'product-taste.md',
+            destination: 'docs/project-guides/product-taste.md',
+            onExisting: undefined,
+          },
+        ],
+      },
+      {
         id: 'typescript-ci-setup',
         kind: 'guide',
         files: [
